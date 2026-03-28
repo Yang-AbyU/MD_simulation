@@ -1,0 +1,9 @@
+Minimization 
+&cntrl
+imin=1,
+ntmin=1,
+maxcyc=2000,
+ncyc=1000, 
+ntpr=50,
+cut=8.0,
+/
